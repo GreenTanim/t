@@ -1,0 +1,13 @@
+# Dependencies
+node_modules/
+
+# Local env
+.env
+.env.local
+
+# Vercel local files
+.vercel/
+
+# OS files
+.DS_Store
+Thumbs.db

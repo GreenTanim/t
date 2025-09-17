@@ -1,0 +1,21 @@
+{
+  "name": "telegram-supabase-vercel-bot",
+  "version": "1.0.0",
+  "description": "A Telegram bot using Telegraf, Supabase for storage, and Vercel for deployment",
+  "type": "module",
+  "main": "src/dev.js",
+  "scripts": {
+    "dev": "node src/dev.js",
+    "set-webhook": "node scripts/setWebhook.js",
+    "delete-webhook": "node scripts/deleteWebhook.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.45.3",
+    "dotenv": "^16.4.5",
+    "node-fetch": "^3.3.2",
+    "telegraf": "^4.16.3"
+  }
+}

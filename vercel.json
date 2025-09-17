@@ -1,0 +1,15 @@
+{
+  "version": 2,
+  "builds": [
+    { "src": "api/telegram-webhook.js", "use": "@vercel/node" }
+  ],
+  "env": {
+    "TELEGRAM_BOT_TOKEN": "",
+    "SUPABASE_URL": "",
+    "SUPABASE_SERVICE_ROLE_KEY": "",
+    "SUPABASE_ANON_KEY": ""
+  },
+  "routes": [
+    { "src": "/", "status": 200, "dest": "/api/telegram-webhook" }
+  ]
+}
